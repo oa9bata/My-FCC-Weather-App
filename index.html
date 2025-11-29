@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Weather App</h1>
+
+    <div class="controls">
+      <select id="select">
+        <option value="">Select a city</option>
+        <option value="new york">New York</option>
+        <option value="los angeles">Los Angeles</option>
+        <option value="chicago">Chicago</option>
+        <option value="paris">Paris</option>
+        <option value="tokyo">Tokyo</option>
+        <option value="london">London</option>
+      </select>
+      <button id="get-weather-btn">Get Weather</button>
+    </div>
+
+    <div class="weather-info">
+      <div class="weather-header">
+        <img id="weather-icon" src="" alt="weather icon">
+        <div class="header-info">
+          <div id="location"></div>
+          <div id="weather-main"></div>
+        </div>
+      </div>
+
+      <div class="temperature">
+        <div class="temp-box">
+          <div class="temp-label">Temperature</div>
+          <div class="temp-value" id="main-temperature"></div>
+        </div>
+        <div class="temp-box">
+          <div class="temp-label">Feels Like</div>
+          <div class="temp-value" id="feels-like"></div>
+        </div>
+      </div>
+
+      <div class="details">
+        <div class="detail-item">
+          <div class="temp-label">Humidity</div>
+          <div class="detail-value" id="humidity"></div>
+        </div>
+        <div class="detail-item">
+          <div class="temp-label">Wind Speed</div>
+          <div class="detail-value" id="wind"></div>
+        </div>
+        <div class="detail-item">
+          <div class="temp-label">Wind Gust</div>
+          <div class="detail-value" id="wind-gust"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
